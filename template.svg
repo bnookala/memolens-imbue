@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" fill="none">
+  <title>Memolens: a shared timeline of memories, each with photos and the friends who were there</title>
+  <rect width="240" height="160" rx="14" fill="#fdf6e7"/>
+  <rect x="0.5" y="0.5" width="239" height="159" rx="13.5" stroke="#ead9bd"/>
+  <!-- top bar: name, search, your face -->
+  <rect x="14" y="12" width="34" height="6" rx="3" fill="#3a1d1d"/>
+  <rect x="70" y="9" width="110" height="12" rx="6" fill="#fffaf0" stroke="#ead9bd"/>
+  <circle cx="220" cy="15" r="6" fill="#d26645"/>
+  <!-- the timeline's line and its days -->
+  <line x1="48" y1="38" x2="48" y2="152" stroke="#ead9bd" stroke-width="2"/>
+  <circle cx="48" cy="48" r="4" fill="#d26645"/>
+  <circle cx="48" cy="96" r="4" fill="#d26645"/>
+  <circle cx="48" cy="140" r="4" fill="#d26645"/>
+  <rect x="18" y="45" width="20" height="5" rx="2.5" fill="#7a5c56"/>
+  <rect x="18" y="93" width="20" height="5" rx="2.5" fill="#7a5c56"/>
+  <rect x="18" y="137" width="20" height="5" rx="2.5" fill="#7a5c56"/>
+  <!-- memory 1: a beach day, with a sticker -->
+  <rect x="60" y="32" width="64" height="44" rx="7" fill="#9dcbe6"/>
+  <rect x="60" y="52" width="64" height="9" fill="#3e8cb4"/>
+  <path d="M60 64 L92 58 L124 62 L124 69 Q124 76 117 76 L67 76 Q60 76 60 69 Z" fill="#eed6a0"/>
+  <circle cx="112" cy="41" r="5" fill="#fade82"/>
+  <path d="M70 62 A9 9 0 0 1 88 62 Z" fill="#d26645"/>
+  <rect x="78.5" y="62" width="1" height="9" fill="#78594a"/>
+  <path d="M101 40 L102.8 43.8 L107 44.3 L103.9 47.1 L104.7 51.2 L101 49.1 L97.3 51.2 L98.1 47.1 L95 44.3 L99.2 43.8 Z" fill="#f5c542"/>
+  <rect x="134" y="40" width="66" height="7" rx="3.5" fill="#3a1d1d"/>
+  <rect x="134" y="53" width="80" height="5" rx="2.5" fill="#7a5c56" opacity="0.7"/>
+  <circle cx="139" cy="68" r="5" fill="#4a6f93"/>
+  <circle cx="147" cy="68" r="5" fill="#d26645"/>
+  <circle cx="155" cy="68" r="5" fill="#9a6a12"/>
+  <circle cx="163" cy="68" r="5" fill="#6b7d2e"/>
+  <!-- memory 2: a birthday cake -->
+  <rect x="60" y="82" width="64" height="30" rx="7" fill="#553446"/>
+  <path d="M60 103 H124 V105 Q124 112 117 112 H67 Q60 112 60 105 Z" fill="#956445"/>
+  <rect x="80" y="93" width="24" height="12" fill="#f6e2d6"/>
+  <rect x="80" y="98" width="24" height="2" fill="#d6607a"/>
+  <rect x="84" y="88" width="1.5" height="5" fill="#faf0c8"/>
+  <rect x="91" y="88" width="1.5" height="5" fill="#faf0c8"/>
+  <rect x="98" y="88" width="1.5" height="5" fill="#faf0c8"/>
+  <rect x="134" y="88" width="72" height="7" rx="3.5" fill="#3a1d1d"/>
+  <rect x="134" y="100" width="64" height="5" rx="2.5" fill="#7a5c56" opacity="0.7"/>
+  <!-- memory 3: game night, cut off at the bottom -->
+  <path d="M60 135 Q60 128 67 128 H117 Q124 128 124 135 V160 H60 Z" fill="#e2c496"/>
+  <rect x="70" y="134" width="44" height="26" fill="#34624c"/>
+  <circle cx="80" cy="144" r="3" fill="#e6504a"/>
+  <circle cx="89" cy="144" r="3" fill="#fad250"/>
+  <circle cx="98" cy="144" r="3" fill="#5a96dc"/>
+  <rect x="134" y="134" width="50" height="7" rx="3.5" fill="#3a1d1d"/>
+  <!-- the plus button -->
+  <circle cx="218" cy="138" r="12" fill="#d26645"/>
+  <rect x="212" y="137" width="12" height="2" rx="1" fill="#fff8ec"/>
+  <rect x="217" y="132" width="2" height="12" rx="1" fill="#fff8ec"/>
+</svg>
